@@ -8,7 +8,7 @@ Analyze a resume against a job description and generate ATS keywords, gaps, bull
 
 ## Why this project exists
 
-This is a portfolio-ready MVP in the **career services** lane. It demonstrates practical API product thinking, clean documentation, tests, and a working local browser demo.
+Tailoring a resume for every job application is a slog. Paste in a job description, paste in your resume, and get back a straightforward gap analysis — missing keywords, skill mismatches, suggested bullet rewrites, and a cover letter draft to work from.
 
 ## Features
 
