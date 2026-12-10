@@ -30,7 +30,7 @@ Tailoring a resume for every job application is a slog. Paste in a job descripti
 
 ```bash
 uv sync
-uv run uvicorn src.main:app --reload --port 8102
+uv run uvicorn src.main:app --host 127.0.0.1 --port 8102
 ```
 
 Then open: http://localhost:8102
@@ -41,17 +41,19 @@ Windows one-click launcher: `run.bat`
 
 - `GET /` - browser demo
 - `GET /api/health` - health check
+- `POST /api/analyze?persist=false` - preview evidence and drafts with `resume`, `job_description`, and optional `company` and `role`. The legacy default records a score and keyword summary locally.
+- `/api/workspaces` - save, reopen, export, and delete versioned drafts
 - `GET /docs` - interactive FastAPI docs
 
 ## Verification
 
 ```bash
 uv run pytest -q
+uv run python -m src.evaluate
 ```
 
-## Roadmap
+Use **Load synthetic example** to try the workflow without entering personal data. The match score is the share of recognized job skills with affirmative resume evidence. The evaluation reports recognition recall, supported-skill recall, and suggestions missing labeled support or exact citations.
 
-- Add authenticated user accounts
-- Add production deployment config
-- Replace deterministic helper logic with local Ollama model calls where useful
-- Add screenshots and a short demo GIF
+### Local data
+
+The application works locally without an external model or service. Browser previews leave the database untouched. **Save version** stores the source texts and drafts in `data/app.sqlite`. **Delete workspace** removes its saved versions. Markdown exports contain the saved drafts and their target role and company. Run the service on loopback for personal use.

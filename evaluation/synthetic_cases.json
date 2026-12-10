@@ -1,0 +1,38 @@
+[
+  {
+    "id": "affirmative-vs-negated",
+    "source": {
+      "resume": "Built Python jobs for transit alerts. No professional Kubernetes experience.",
+      "job_description": "Operate Kubernetes clusters. Automate services with Python. Maintain AWS resources."
+    },
+    "job_skills": ["python", "kubernetes", "aws"],
+    "supported_skills": ["python"]
+  },
+  {
+    "id": "aliases-and-punctuation",
+    "source": {
+      "resume": "Shipped Node.js services backed by Postgres. Learning Azure.",
+      "job_description": "Maintain NodeJS microservices and PostgreSQL. Experience with Azure required."
+    },
+    "job_skills": ["node.js", "postgresql", "azure"],
+    "supported_skills": ["node.js", "postgresql"]
+  },
+  {
+    "id": "specialized-terminology",
+    "source": {
+      "resume": "Built C# and .NET tools. Applied supply chain forecasting to inventory planning.",
+      "job_description": "Build C# services on .NET. Own supply chain forecasting for stock planning."
+    },
+    "job_skills": ["c#", ".net", "supply chain forecasting"],
+    "supported_skills": ["c#", ".net", "supply chain forecasting"]
+  },
+  {
+    "id": "no-evidence",
+    "source": {
+      "resume": "Supported a community event and prepared printed newsletters.",
+      "job_description": "Build automated dashboards in Tableau and Power BI."
+    },
+    "job_skills": ["tableau", "power bi"],
+    "supported_skills": []
+  }
+]

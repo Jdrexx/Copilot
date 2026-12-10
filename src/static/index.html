@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Career Copilot</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>AI Career Copilot</h1>
+        <p>
+          Match your resume to a job description and build a draft from the
+          evidence.
+        </p>
+      </header>
+      <section class="card">
+        <h2>Resume and target role</h2>
+        <form id="analysis-form">
+          <div class="columns">
+            <label
+              >Company
+              <input id="company" maxlength="200" placeholder="Target Company"
+            /></label>
+            <label
+              >Role <input id="role" maxlength="200" placeholder="Target Role"
+            /></label>
+            <label
+              >Resume
+              <textarea
+                id="resume"
+                rows="10"
+                required
+                minlength="20"
+                maxlength="100000"
+              ></textarea>
+            </label>
+            <label
+              >Job description
+              <textarea
+                id="job-description"
+                rows="10"
+                required
+                minlength="20"
+                maxlength="100000"
+              ></textarea>
+            </label>
+          </div>
+          <div class="actions">
+            <button type="submit">Analyze</button>
+            <button id="demo" type="button" class="secondary">
+              Load synthetic example
+            </button>
+          </div>
+        </form>
+        <p>
+          Previews are temporary. Saving a version stores the source text and
+          drafts in this device's local database.
+        </p>
+      </section>
+      <p id="status" role="status"></p>
+      <section id="results" class="card" hidden>
+        <h2>Evidence and drafts</h2>
+        <p id="score"></p>
+        <ul id="requirements" class="requirements"></ul>
+        <div id="suggestions"></div>
+        <label
+          >Cover letter draft
+          <textarea id="cover-letter" rows="12" maxlength="30000"></textarea>
+        </label>
+        <div class="actions">
+          <button id="save" type="button">Save version</button>
+          <button id="save-new" type="button" class="secondary" hidden>
+            Save as new workspace
+          </button>
+        </div>
+      </section>
+      <section class="card">
+        <h2>Saved workspaces</h2>
+        <div class="columns">
+          <label
+            >Workspace
+            <select id="workspaces">
+              <option value="">Choose a workspace</option>
+            </select></label
+          >
+          <label
+            >Version
+            <select id="versions" disabled>
+              <option value="">Choose a version</option>
+            </select></label
+          >
+        </div>
+        <div class="actions">
+          <a id="export" hidden download>Export saved Markdown</a>
+          <button id="delete" class="secondary" type="button" disabled>
+            Delete workspace
+          </button>
+        </div>
+        <p id="selected"></p>
+      </section>
+    </main>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
